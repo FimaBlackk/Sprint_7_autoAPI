@@ -1,4 +1,4 @@
-package constants;
+package Constants;
 
 public class ResponseFields {
     public static final String OK = "ok";

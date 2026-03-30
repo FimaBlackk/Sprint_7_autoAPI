@@ -1,4 +1,4 @@
-package constants;
+package Constants;
 
 public class Colors {
     public static final String BLACK = "Black";
