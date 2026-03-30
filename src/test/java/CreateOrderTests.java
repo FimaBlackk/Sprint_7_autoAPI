@@ -1,6 +1,6 @@
-import constants.Colors;
-import constants.ResponseFields;
-import constants.TestData;
+import Constants.Colors;
+import Constants.ResponseFields;
+import Constants.TestData;
 import io.qameta.allure.Description;
 import io.qameta.allure.junit4.DisplayName;
 import io.restassured.RestAssured;

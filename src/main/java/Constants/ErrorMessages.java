@@ -1,4 +1,4 @@
-package constants;
+package Constants;
 
 public class ErrorMessages {
     public static final String LOGIN_USED_ERROR = "Этот логин уже используется. Попробуйте другой.";
